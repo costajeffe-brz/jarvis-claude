@@ -5,7 +5,7 @@
 
 JARVIS is a personal operating system built on top of Claude. It transforms Claude from a chatbot into a structured daily command center — with slash commands, priority routing, ritual workflows, and deep context management.
 
-This repository also includes **Board Super Simulation**, a strategic decision-making framework that assembles a virtual board of 6 world-class experts to pressure-test any business idea or project.
+This repository also includes **Board Super Simulation**, a strategic decision-making framework that assembles a virtual board of 59 world-class experts across 7 specialized panels to pressure-test any decision, product, or business idea.
 
 ---
 
