@@ -93,18 +93,24 @@ Add `board-super-simulation/SKILL.md` as a skill. Then say:
 
 ## Board Super Simulation
 
-A strategic pressure-testing framework with 6 expert board members:
+A strategic pressure-testing framework with **59 world-class experts across 7 specialized panels**, operating at 3 levels of depth.
 
-| Member | Lens |
-|---|---|
-| Michael Porter | Competitive strategy |
-| Clayton Christensen | Disruptive innovation |
-| Peter Thiel | Monopolies & contrarian thinking |
-| Sheryl Sandberg | Scale & go-to-market |
-| Andrew Chen | Growth & retention |
-| Brian Chesky | Product & community |
+| Panel | Members | President |
+|---|---|---|
+| Psychology & Influence | 7 | Daniel Kahneman |
+| Marketing & Copy | 7 | David Ogilvy |
+| Brand & Experience | 7 | Steve Jobs |
+| Tech & Trends | 5 | Jensen Huang |
+| Sales & Conversion | 9 | Alex Hormozi |
+| Design & Product | 7 | Dieter Rams |
+| Strategy & Capital | 17 | Warren Buffett |
 
-The board analyzes your project across 9 structured sections, including individual verdicts, conflict points, risk matrix, unit economics, and a 90-day action plan. Output is a full HTML document.
+**3 levels of analysis:**
+- **Level 1** — Quick Panel: 5 most relevant members, direct verdict
+- **Level 2** — Specialized Board: 7 members across disciplines, debate + verdict
+- **Level 3** — Full Super Board: all 7 panels deliberate, presidents converge for final synthesis
+
+Each member speaks in their own authentic voice. Disagreement is preserved — conflict is where the value lives.
 
 ---
 
